@@ -1,5 +1,17 @@
 variable "aws_profile" {
-    type = string
-    description = "AWS named profile to use"
-    default = "company"
+  type        = string
+  description = "AWS named profile to use"
+  default     = "company"
+}
+
+variable "instance_name" {
+  description = "Vlaue of the EC2 instance's Name tag"
+  type        = string
+  default     = "learn-terraform"
+}
+
+variable "instance_type" {
+  description = "The EC2 instance's type"
+  type        = string
+  default     = "t2.micro"
 }
